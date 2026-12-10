@@ -1,0 +1,8 @@
+{
+  // Static preview of the remastered site. Only dist/ is published (run make_dist.py first).
+  "name": "klassic-wheels",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": "./dist"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "klassic-wheels",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node scripts/build-pages.mjs && node --check server.js",
+    "lint": "node --check server.js && node --check scripts/build-pages.mjs && node --check js/main.js && node --check js/rim3d.js && node --check js/intro.js && node --check js/home.js && node --check js/products.js && node --check js/capabilities.js && node --check js/net.js && node --check js/company.js && node --check js/recognition.js && node --check js/contact.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "multer": "^2.0.2"
+  }
+}

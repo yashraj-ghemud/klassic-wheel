@@ -1,0 +1,135 @@
+<!--{"title":"Product catalog — steel wheel rims | Klassic Wheels","description":"Browse Klassic Wheels' standard range of steel wheel rims for two-wheelers, three-wheelers, four-wheelers, e-rickshaws and agriculture, with full dimensions and 3D views.","scripts":"<script type=\"module\" src=\"js/products.js\"></script>"}-->
+<section class="page-hero">
+  <div class="wrap">
+    <div class="crumbs-row">
+      <div class="crumbs"><a href="index.html">Home</a><span>/</span><span>Products</span></div>
+      <div class="theme-switch" data-theme-switch role="group" aria-label="Showroom lighting mode">
+        <button type="button" data-theme-set="light" aria-pressed="true"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3.4" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5v2M8 12.5v2M1.5 8h2M12.5 8h2M3.4 3.4l1.4 1.4M11.2 11.2l1.4 1.4M12.6 3.4l-1.4 1.4M4.8 11.2l-1.4 1.4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>Light</button>
+        <button type="button" data-theme-set="dark" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M12.8 10.2A5.5 5.5 0 0 1 5.8 3.2a5.5 5.5 0 1 0 7 7Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>Foundry</button>
+      </div>
+    </div>
+    <div class="row">
+      <h1 data-split>The catalog, drawn to&nbsp;spec.</h1>
+      <div>
+        <p class="lede" data-reveal>27 standard rim designs across five segments. <span class="ph-hide">Hover a rim to see its technical drawing — open</span><span class="ph-only">Scroll and each rim turns into its technical drawing. Tap</span> it to inspect an interactive 3D engineering model with cutaway and exploded assembly.</p>
+        <a class="btn ghost" href="assets/vehicles/Product-Catalog.pdf" download data-reveal style="margin-top:18px">Download catalog PDF <span class="ic"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 2v9M3 7l4 4 4-4M2 13h10" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="subnav" aria-label="Filters">
+  <div class="wrap finder-bar" style="overflow:visible">
+    <div class="group" id="f-seg" role="group" aria-label="Segment"></div>
+    <div class="group">
+      <div class="group" id="f-size" role="group" aria-label="Rim size"></div>
+      <label class="search"><span class="sr-only">Search by part code or vehicle</span>
+        <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m11 11 3.5 3.5" stroke="currentColor" stroke-width="1.6"/></svg>
+        <input id="f-q" type="search" placeholder="Part code or vehicle" autocomplete="off">
+      </label>
+    </div>
+  </div>
+</section>
+
+<section class="pad-sm" style="padding-top:28px">
+  <div class="wrap">
+    <div class="result-meta">
+      <span id="count" aria-live="polite"></span>
+      <div class="view-toggle" role="group" aria-label="View">
+        <button aria-pressed="true" data-view="grid">Cards</button>
+        <button aria-pressed="false" data-view="table">Spec table</button>
+      </div>
+    </div>
+    <div class="p-grid" id="grid"></div>
+    <div class="spec-table-wrap" id="table" hidden>
+      <table class="spec-table">
+        <thead><tr><th>Part code</th><th>Fitted on</th><th>Segment</th><th>Type</th><th>Rim (in)</th><th>Bore Ø</th><th>PCD</th><th>Bolt hole Ø</th><th>Bolts</th><th>Offset</th><th></th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="empty" id="empty" hidden>No rim in the standard range matches that. <a class="link-arrow" href="contact.html#enquiry">Ask us — we make more than we list →</a></p>
+    <p class="mono muted" style="margin-top:22px">All dimensions in mm unless stated. Not every item is listed — contact us for any size or application you don't see.</p>
+  </div>
+</section>
+
+<section class="pad tint-paper2 round-top">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="kicker" data-reveal>On the road</span><h2 data-split>You've ridden on our rims.</h2></div>
+      <p class="lede" data-reveal>Some of the vehicles our standard range is built for.</p>
+    </div>
+    <div class="fitted" id="fitted"></div>
+  </div>
+</section>
+
+<section class="pad tint-paper2">
+  <div class="wrap">
+    <div class="cta" data-reveal>
+      <svg class="deco" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96" fill="none" stroke="#fff" stroke-width="6"/><circle cx="100" cy="100" r="70" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="20 10"/><circle cx="100" cy="100" r="22" fill="none" stroke="#fff" stroke-width="5"/><g fill="#fff"><circle cx="100" cy="52" r="7"/><circle cx="148" cy="100" r="7"/><circle cx="100" cy="148" r="7"/><circle cx="52" cy="100" r="7"/></g></svg>
+      <div><span class="kicker" style="color:#fff">Development</span><h2 style="margin-top:18px">Building a new vehicle?</h2></div>
+      <div>
+        <p>Share your drawing or target dimensions. We'll work through design, tooling and testing with your team.</p>
+        <a class="btn" href="contact.html#enquiry">Talk to engineering <span class="ic"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="scrim"></div>
+  <div class="panel" role="dialog" aria-modal="true" aria-labelledby="d-title">
+    <span class="grab" aria-hidden="true"></span>
+    <button class="close" aria-label="Close"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M2 2l12 12M14 2 2 14" stroke="currentColor" stroke-width="1.8"/></svg></button>
+    <div class="viewer">
+      <canvas id="d-canvas" aria-label="Interactive 3D model of the selected rim. Drag to rotate." role="img"></canvas>
+      <div class="viewer-top">
+        <span class="viewer-badge">Drag to orbit · 3D CAD spec</span>
+      </div>
+      <div class="studio-dock-shell" id="drawer-studio-dock">
+        <button class="studio-dock-toggle" type="button" data-sd-collapse aria-expanded="true">
+          <svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 4h10M2 7h10M2 10h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <span>Hide controls</span>
+        </button>
+        <div class="studio-dock" role="toolbar" aria-label="3D Rim Studio controls">
+          <label class="sd-group">
+            <span class="sd-label">Explode</span>
+            <input class="sd-slider" type="range" min="0" max="100" value="0" data-sd-explode aria-label="Exploded assembly separation">
+            <span class="sd-val" data-sd-explode-val>0%</span>
+          </label>
+          <span class="studio-divider" aria-hidden="true"></span>
+          <div class="sd-group">
+            <button class="sd-toggle" type="button" data-sd-cutaway aria-pressed="false">Cutaway</button>
+            <button class="sd-toggle" type="button" data-sd-tire aria-pressed="false">Tire</button>
+            <button class="sd-toggle" type="button" data-sd-wire aria-pressed="false">CAD</button>
+          </div>
+          <span class="studio-divider" aria-hidden="true"></span>
+          <div class="sd-group sd-swatches" role="group" aria-label="Rim coating finish">
+            <button class="sd-swatch" type="button" data-sd-finish="silver" aria-pressed="true" aria-label="Silver CED Metallic" title="Silver CED Metallic" style="background:linear-gradient(135deg,#f0f3f6,#9da6ad)"></button>
+            <button class="sd-swatch" type="button" data-sd-finish="black" aria-pressed="false" aria-label="Gloss Black Topcoat" title="Gloss Black Topcoat" style="background:linear-gradient(135deg,#3b4047,#121417)"></button>
+            <button class="sd-swatch" type="button" data-sd-finish="raw" aria-pressed="false" aria-label="Raw Brushed Steel" title="Raw Brushed Steel" style="background:linear-gradient(135deg,#c9cfd4,#7e8790)"></button>
+            <button class="sd-swatch" type="button" data-sd-finish="gunmetal" aria-pressed="false" aria-label="Foundry Gunmetal Satin" title="Foundry Gunmetal Satin" style="background:linear-gradient(135deg,#66707a,#313840)"></button>
+          </div>
+          <span class="studio-divider" aria-hidden="true"></span>
+          <div class="sd-group sd-seg" role="group" aria-label="Camera preset">
+            <button class="sd-btn" type="button" data-sd-cam="studio" aria-pressed="true">3/4</button>
+            <button class="sd-btn" type="button" data-sd-cam="face" aria-pressed="false">Face</button>
+            <button class="sd-btn" type="button" data-sd-cam="profile" aria-pressed="false">Profile</button>
+            <button class="sd-btn" type="button" data-sd-cam="iso" aria-pressed="false">Iso</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="info">
+      <div>
+        <span class="mono muted" id="d-seg"></span>
+        <h2 class="h3" id="d-title" style="font-size:clamp(28px,2.8vw,42px);margin-top:8px"></h2>
+        <p class="muted" id="d-fit" style="margin-top:8px"></p>
+      </div>
+      <div class="dl" id="d-dl"></div>
+      <div class="photo-row" id="d-photos"></div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto">
+        <a class="btn ember" id="d-enquire" href="contact.html#enquiry">Enquire about this rim <span class="ic"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></a>
+      </div>
+    </div>
+  </div>
+</div>

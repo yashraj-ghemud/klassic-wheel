@@ -1,0 +1,14 @@
+# build output and local tooling
+dist/
+.wrangler/
+__pycache__/
+node_modules/
+*.part
+
+# raw originals kept locally only (not used by the site)
+_originals/
+
+# enquiry data written by the PHP backend at runtime
+api/storage/*.csv
+api/storage/*.json
+api/storage/*.log

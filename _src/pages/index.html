@@ -1,0 +1,269 @@
+<!--{"title":"Klassic Wheels Ltd. — Steel & alloy wheel rims, made in India since 1994","description":"Klassic Wheels makes steel and alloy wheel rims for two-wheelers, three-wheelers, four-wheelers, electric vehicles and agriculture — 12 million+ rims a year from nine locations across India.","canonical":"","scripts":"<script type=\"module\" src=\"js/intro.js\"></script><script type=\"module\" src=\"js/home.js\"></script>"}-->
+<div class="intro" id="intro" aria-hidden="true">
+  <canvas class="intro-3d"></canvas>
+  <div class="intro-vignette" aria-hidden="true"></div>
+  <div class="i-top">
+    <span class="i-loc">KLASSIC WHEELS · AHMEDNAGAR · EST. 1994</span>
+    <button class="skip-intro" type="button">Skip intro →</button>
+  </div>
+
+  <div class="i-story" aria-live="off">
+    <span class="i-kicker" id="i-kicker">01 · BUILT FOR IMPACT</span>
+    <h2 class="i-title" id="i-title">Born to absorb India’s roads.</h2>
+    <p class="i-sub" id="i-sub">Heavy-duty steel rims engineered for real-world load, shock and smooth roll.</p>
+    <div class="i-ticker" id="i-ticker">
+      <span data-road="0">2W Scooters</span>
+      <span data-road="1">3W Autos</span>
+      <span data-road="2">4W Cargo</span>
+      <span data-road="3">EV &amp; Agri</span>
+    </div>
+  </div>
+
+  <div class="i-brand" id="i-brand">
+    <span class="i-brand-kicker">12 MILLION+ RIMS EVERY YEAR</span>
+    <div class="i-brand-name">KLASSIC <span>WHEELS</span></div>
+    <span class="i-brand-line"></span>
+    <span class="i-brand-tag">Wheels for the vehicles India runs on</span>
+  </div>
+
+  <div class="i-bottom">
+    <div class="i-progress-track"><div class="i-progress-fill" id="i-progress-fill"></div></div>
+    <ol class="i-chapters">
+      <li class="on"><b>01</b><span>Impact &amp; Roll</span></li>
+      <li><b>02</b><span>Inside the Rim</span></li>
+      <li><b>03</b><span>In Motion</span></li>
+      <li><b>04</b><span>Klassic Wheels</span></li>
+    </ol>
+  </div>
+</div>
+<script>(function(){var i=document.getElementById('intro'),no=/[?&]nointro/.test(location.search),force=/[?&]intro/.test(location.search),rm=matchMedia('(prefers-reduced-motion: reduce)').matches;if((no||(rm&&!force))){i&&i.remove()}else{document.documentElement.classList.add('intro-on')}})();</script>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="hero-utility" data-reveal>
+        <span class="kicker">Wheel rim manufacturer · Since 1994</span>
+        <div class="hero-utility-actions">
+          <div class="theme-switch" data-theme-switch role="group" aria-label="Showroom lighting mode">
+            <button type="button" data-theme-set="light" aria-pressed="true"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3.4" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5v2M8 12.5v2M1.5 8h2M12.5 8h2M3.4 3.4l1.4 1.4M11.2 11.2l1.4 1.4M12.6 3.4l-1.4 1.4M4.8 11.2l-1.4 1.4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>Light</button>
+            <button type="button" data-theme-set="dark" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M12.8 10.2A5.5 5.5 0 0 1 5.8 3.2a5.5 5.5 0 1 0 7 7Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>Foundry</button>
+          </div>
+          <button class="replay-btn" type="button" data-replay-intro aria-label="Replay 3D rolling wheel intro">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8a5 5 0 1 0 1.4-3.5L3 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 2.5V6h3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            3D Intro
+          </button>
+        </div>
+      </div>
+      <h1 data-split>Wheels for the vehicles India <span class="em">runs on.</span></h1>
+      <p class="lede" data-reveal style="--d:220ms">From the scooter in your driveway to the auto-rickshaw at the corner and the tiller in the field — Klassic rims carry them. Steel and alloy, 12&nbsp;million+ a year, from nine locations across India.</p>
+      <div class="actions" data-reveal style="--d:340ms">
+        <a class="btn ember" href="products.html">Explore the catalog <span class="ic"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></a>
+        <a class="btn ghost" href="capabilities.html">How we build <span class="ic"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></a>
+      </div>
+      <div class="hero-meta" data-reveal style="--d:460ms">
+        <div class="dots" role="tablist" aria-label="Featured rims"></div>
+        <span class="now" aria-live="polite"></span>
+      </div>
+    </div>
+
+    <div class="hero-stage-wrap" data-reveal style="--d:140ms">
+      <div class="hero-stage">
+        <div class="rings" aria-hidden="true"></div>
+        <div class="floor" aria-hidden="true"></div>
+        <canvas id="hero-rim" aria-label="Interactive 3D model of a Klassic steel wheel rim, drawn from its catalog dimensions" role="img"></canvas>
+        <div class="annot" aria-hidden="true"><svg></svg></div>
+        <button class="gyro-btn ph-only" id="gyro-btn" type="button" aria-pressed="false" aria-label="Tilt phone to inspect 3D rim">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><ellipse cx="8" cy="8" rx="6" ry="2.4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+          <span>Tilt 3D</span>
+        </button>
+        <button class="swipe prev" type="button" aria-label="Previous rim" title="Previous rim"><svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button class="swipe next" type="button" aria-label="Next rim" title="Next rim"><svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+
+      <div class="hero-specs ph-only" aria-live="polite">
+        <div><b>Rim</b><span data-s="rim">—</span></div>
+        <div><b>Bolts</b><span data-s="bolts">—</span></div>
+        <div><b>PCD</b><span data-s="pcd">—</span></div>
+        <div><b>Bore</b><span data-s="bore">—</span></div>
+      </div>
+
+      <div class="studio-dock-shell" id="hero-studio-dock">
+        <button class="studio-dock-toggle" type="button" data-sd-collapse aria-expanded="true" title="Toggle 3D studio controls (H)">
+          <svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 4h10M2 7h10M2 10h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <span>Hide controls</span>
+        </button>
+        <div class="studio-dock" role="toolbar" aria-label="3D Rim Engineering Studio controls">
+          <label class="sd-group">
+            <span class="sd-label">Explode</span>
+            <input class="sd-slider" type="range" min="0" max="100" value="0" data-sd-explode aria-label="Exploded assembly separation">
+            <span class="sd-val" data-sd-explode-val>0%</span>
+          </label>
+          <span class="studio-divider" aria-hidden="true"></span>
+          <div class="sd-group">
+            <button class="sd-toggle" type="button" data-sd-cutaway aria-pressed="false">Cutaway</button>
+            <button class="sd-toggle" type="button" data-sd-tire aria-pressed="false">Tire</button>
+            <button class="sd-toggle" type="button" data-sd-wire aria-pressed="false">CAD</button>
+          </div>
+          <span class="studio-divider" aria-hidden="true"></span>
+          <div class="sd-group sd-swatches" role="group" aria-label="Rim coating finish">
+            <button class="sd-swatch" type="button" data-sd-finish="silver" aria-pressed="true" aria-label="Silver CED Metallic" title="Silver CED Metallic" style="background:linear-gradient(135deg,#f0f3f6,#9da6ad)"></button>
+            <button class="sd-swatch" type="button" data-sd-finish="black" aria-pressed="false" aria-label="Gloss Black Topcoat" title="Gloss Black Topcoat" style="background:linear-gradient(135deg,#3b4047,#121417)"></button>
+            <button class="sd-swatch" type="button" data-sd-finish="raw" aria-pressed="false" aria-label="Raw Brushed Steel" title="Raw Brushed Steel" style="background:linear-gradient(135deg,#c9cfd4,#7e8790)"></button>
+            <button class="sd-swatch" type="button" data-sd-finish="gunmetal" aria-pressed="false" aria-label="Foundry Gunmetal Satin" title="Foundry Gunmetal Satin" style="background:linear-gradient(135deg,#66707a,#313840)"></button>
+          </div>
+          <span class="studio-divider" aria-hidden="true"></span>
+          <div class="sd-group sd-seg" role="group" aria-label="Camera preset">
+            <button class="sd-btn" type="button" data-sd-cam="studio" aria-pressed="true">3/4</button>
+            <button class="sd-btn" type="button" data-sd-cam="face" aria-pressed="false">Face</button>
+            <button class="sd-btn" type="button" data-sd-cam="profile" aria-pressed="false">Profile</button>
+            <button class="sd-btn" type="button" data-sd-cam="iso" aria-pressed="false">Iso</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll" aria-hidden="true">Scroll<i></i></div>
+</section>
+
+<section class="pad-sm">
+  <div class="wrap">
+    <div class="marquee-label"><span class="kicker">Supplying India's vehicle makers</span><a class="link-arrow mono" href="recognition.html#customers">All customers →</a></div>
+  </div>
+  <div class="marquee" aria-label="Customers"><div class="marquee-track"></div></div>
+</section>
+
+<section class="pad">
+  <div class="wrap">
+    <div class="about-split">
+      <div class="photo" data-reveal="clip">
+        <img decoding="async" src="assets/img/Klassic-Wheels-Ltd.webp" alt="Klassic Wheels plant building in Ahmednagar" data-parallax="0.08" loading="lazy">
+        <div class="badge"><span class="mono muted">Certified</span><strong>IATF 16949</strong><span class="mono muted">: 2016</span></div>
+      </div>
+      <div>
+        <span class="kicker" data-reveal>Who we are</span>
+        <p class="pull" data-reveal>A family-founded engineering company that grew into a strategic rim supplier for India's major automotive OEMs.</p>
+        <p class="muted" data-reveal>Founded in 1994, Klassic Wheels Ltd makes steel rims for two-, three- and four-wheelers and alloy wheels for two-wheelers. Our integrated plants are equipped with specialised machinery to meet every customer requirement with precision — and to deliver to international quality standards.</p>
+        <p class="muted" data-reveal>Our CED coating plant uses a nanotechnology pre-treatment, our test lab checks every design for fatigue and impact, and service units in five states keep supply close to our customers.</p>
+        <a class="link-arrow" href="company.html" data-reveal>The Klassic story →</a>
+      </div>
+    </div>
+    <div class="stats" style="margin-top:clamp(56px,8vw,110px)">
+      <div class="stat" data-reveal><div class="val"><span data-odo="1994"></span></div><div class="lbl">Year our first plant opened in Ahmednagar</div></div>
+      <div class="stat" data-reveal style="--d:80ms"><div class="val"><span data-odo="12"></span><small>Mn</small><sup>+</sup></div><div class="lbl">Wheel rims a year of installed capacity</div></div>
+      <div class="stat" data-reveal style="--d:160ms"><div class="val"><span data-odo="27"></span><sup>+</sup></div><div class="lbl">Rim designs in the standard range</div></div>
+      <div class="stat" data-reveal style="--d:240ms"><div class="val"><span data-odo="09"></span></div><div class="lbl">Plants and service units across India</div></div>
+      <div class="stat" data-reveal style="--d:320ms"><div class="val"><span data-odo="500"></span><sup>+</sup></div><div class="lbl">People on our shop floors and offices</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="pad tint-paper2 round-top">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="kicker" data-reveal>Product range</span><h2 data-split>Built for every road.</h2></div>
+      <p class="lede" data-reveal>Five segments, one standard — each rim shown with the vehicle it rolls under.</p>
+    </div>
+    <div class="segs" id="segs"></div>
+  </div>
+</section>
+
+<section class="roll tint-paper2" id="process" style="--steps:7">
+  <div class="roll-sticky">
+    <div class="wrap roll-head">
+      <div><span class="kicker">Manufacturing process</span><h2 style="margin-top:18px">From coil to customer.</h2></div>
+      <div class="roll-count"><b class="cur">01</b> / 07</div>
+    </div>
+    <div class="roll-track"></div>
+    <div class="wrap road" aria-hidden="true">
+      <div class="trail"></div>
+      <svg class="wheel" viewBox="0 0 80 80">
+        <circle cx="40" cy="40" r="37" fill="#1b1e22"/>
+        <circle cx="40" cy="40" r="27" fill="#d3d8dc"/>
+        <circle cx="40" cy="40" r="22" fill="none" stroke="#9aa3aa" stroke-width="1.5"/>
+        <circle cx="40" cy="40" r="7" fill="#f4f1eb" stroke="#9aa3aa"/>
+        <g fill="#f4f1eb" stroke="#9aa3aa"><circle cx="40" cy="27" r="2.6"/><circle cx="53" cy="40" r="2.6"/><circle cx="40" cy="53" r="2.6"/><circle cx="27" cy="40" r="2.6"/></g>
+        <circle cx="58" cy="22" r="2" fill="#e0562c"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="pad">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="kicker" data-reveal>Quality</span><h2 data-split>Tested before it turns.</h2></div>
+      <p class="lede" data-reveal>In-house wheel testing, paint shop and weld penetration labs check our rims before they reach a customer's line.</p>
+    </div>
+    <div class="quality">
+      <div class="cert-stack" data-reveal>
+        <button class="cert" data-lightbox="assets/certs/EMS14001-Certificate-1.jpg" data-caption="ISO 14001 certificate" aria-label="View ISO 14001 certificate"><img decoding="async" src="assets/certs/EMS14001-Certificate-1.jpg" alt="" loading="lazy"></button>
+        <button class="cert" data-lightbox="assets/certs/IATF_Certificate_1.jpg" data-caption="IATF 16949:2016 certificate" aria-label="View IATF 16949 certificate"><img decoding="async" src="assets/certs/IATF_Certificate_1.jpg" alt="" loading="lazy"></button>
+        <button class="cert" data-lightbox="assets/certs/Annex_Certificate.jpg" data-caption="IATF 16949:2016 — annex" aria-label="View IATF 16949 annex"><img decoding="async" src="assets/certs/Annex_Certificate.jpg" alt="" loading="lazy"></button>
+      </div>
+      <div class="lab">
+        <div class="cert-line" data-reveal>
+          <span class="cert-pill"><svg width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M5 9.3 7.6 12 13 6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>IATF 16949:2016</span>
+          <span class="cert-pill"><svg width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M5 9.3 7.6 12 13 6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>ISO 14001</span>
+        </div>
+        <div class="lab-card" data-reveal>
+          <h3>Wheel testing lab <span class="mono">07 tests</span></h3>
+          <ul class="gauges" id="lab-wheel"></ul>
+        </div>
+        <div class="lab-card" data-reveal>
+          <h3>Paint shop lab <span class="mono">11 instruments</span></h3>
+          <ul class="gauges" id="lab-paint"></ul>
+        </div>
+        <a class="link-arrow" href="capabilities.html#testing" data-reveal>Inside the lab →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pad tint-mist round">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="kicker" data-reveal>Locations</span><h2 data-split>Close to every assembly line.</h2></div>
+      <p class="lede" data-reveal>Manufacturing in Ahmednagar, with service units beside our customers' plants in Maharashtra, Haryana, Rajasthan, Karnataka and Gujarat.</p>
+    </div>
+    <div class="net">
+      <div class="net-map" data-reveal="clip"><svg id="net-svg" role="img" aria-label="Distance diagram of Klassic Wheels locations from Ahmednagar"></svg></div>
+      <div class="net-list" id="net-list"></div>
+    </div>
+  </div>
+</section>
+
+<section class="pad">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="kicker" data-reveal>Recognition</span><h2 data-split>Awarded by the people we build for.</h2></div>
+      <a class="btn ghost" href="recognition.html" data-reveal>All awards <span class="ic"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></a>
+    </div>
+    <div class="awards-rail" id="awards-rail"></div>
+  </div>
+</section>
+
+<section class="pad-sm">
+  <div class="wrap quote-band">
+    <div class="big" aria-hidden="true">“</div>
+    <div>
+      <blockquote data-reveal>Your company's position for the current financial year is A1. Thank you for your support and co-operation.</blockquote>
+      <cite data-reveal>Honda Motorcycle &amp; Scooter India Pvt. Ltd. · Supplier rating, 2015–16</cite>
+    </div>
+  </div>
+</section>
+
+<section class="pad">
+  <div class="wrap">
+    <div class="cta" data-reveal>
+      <svg class="deco" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96" fill="none" stroke="#fff" stroke-width="6"/><circle cx="100" cy="100" r="70" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="20 10"/><circle cx="100" cy="100" r="22" fill="none" stroke="#fff" stroke-width="5"/><g fill="#fff"><circle cx="100" cy="52" r="7"/><circle cx="148" cy="100" r="7"/><circle cx="100" cy="148" r="7"/><circle cx="52" cy="100" r="7"/></g></svg>
+      <div>
+        <span class="kicker" style="color:#fff">Custom rims</span>
+        <h2 style="margin-top:18px">Need a size we haven't listed?</h2>
+      </div>
+      <div>
+        <p>Our catalog shows only part of what we make. Send us the application, rim size and bolt pattern — our engineering team will come back to you.</p>
+        <a class="btn" href="contact.html#enquiry">Send your specification <span class="ic"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></a>
+      </div>
+    </div>
+  </div>
+</section>
