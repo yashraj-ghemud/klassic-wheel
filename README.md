@@ -1,3 +1,5 @@
+![A steel strip feeds in and a finished wheel rim rolls across the shop floor](.github/readme-assets/hero.svg)
+
 # Klassic Wheels — website remaster
 
 A new site for klassicwheels.com. It is a fast static site with a small PHP endpoint for the enquiry form. All content, photos and data come from the current site.
